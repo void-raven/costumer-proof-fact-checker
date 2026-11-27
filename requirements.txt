@@ -1,0 +1,6 @@
+google-genai
+tavily-python
+python-dotenv
+requests
+beautifulsoup4
+tldextract

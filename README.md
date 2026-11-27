@@ -1,4 +1,3 @@
-# costumer-proof-fact-checker
 # Customer Proof, Logos & Ecosystem Fact-Checker
 
 Python project that:
